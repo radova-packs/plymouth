@@ -6,7 +6,7 @@
 
 Plymouth is a Linux graphical boot splash program that runs early in the startup process inside the initial ramdisk before the root filesystem is mounted to display smooth, flicker-free animations and handle prompts like disk encryption passwords until your login manager loads.
 
-[!See Documentation]( https://packer.radova/package-name )
+[!See Documentation]( https://packer.radova/plymouth )
 
 # Metadata
 
