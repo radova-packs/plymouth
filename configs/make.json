@@ -1,7 +1,7 @@
 {
-  "name": "filesystem",
-  "repo": "https://gitlab.archlinux.org/archlinux/packaging/packages/filesystem.git",
-  "description": "Give a descrptive description for this package",
+  "name": "plymouth",
+  "repo": "https://gitlab.archlinux.org/archlinux/packaging/packages/plymouth.git",
+  "description": "Graphical boot splash screen",
   "targets": [
 		{
 			"os": "linux",
@@ -25,8 +25,7 @@
 		"destination": "github-release"
 	},
 	"configs": {
-		"config/hyprland.lua": "/usr/share/hypr/hyprland.lua",
-		"usr/lib/systemd/user/hyprland.service": "usr/lib/systemd/user/hyprland.service"
+		"configs/plymouthd.conf": "/etc/plymouth/plymouthd.conf"
 	},
 	"assets": {
 		"assets/wall-0.png": "/usr/share/hypr/wall-0.png",
